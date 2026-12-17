@@ -14,7 +14,7 @@ title: Group Members
            2025 Spring - present <br />
            M.S., Northeastern University, Boston, MA, USA <br />
            B.S., Tianjin University of Technology, China <br />
-           Research Topic: Semantic Communications
+           <strong>Research Topic</strong>: Semantic Communications
        </p>
     </div>
 </div>
@@ -26,7 +26,7 @@ title: Group Members
            2025 Fall - present, co-advised with <a href="https://engineering.rowan.edu/faculty_staff/listing/huaxia-wang.html" target="_blank">Dr. Huaxia Wang</a>  <br /> 
            M.S., University of Chinese Academy of Science,  China<br /> 
            B.S., Shandong University, China <br />
-           Research Topic: Integrated Sensing and Communication
+           <strong>Research Topic</strong>: Integrated Sensing and Communication
        </p>
     </div>
 </div>
