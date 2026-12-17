@@ -12,8 +12,9 @@ title: Group Members
        <p class="media-heading"> 
            <strong>Haoran Chang</strong><br /> 
            2025 Spring - present <br />
-           M.S., Northeastern University, Boston, MA, USA<br />
-           B.S., Tianjin University of Technology, China
+           M.S., Northeastern University, Boston, MA, USA <br />
+           B.S., Tianjin University of Technology, China <br />
+           Research Topic: Semantic Communications
        </p>
     </div>
 </div>
@@ -24,7 +25,8 @@ title: Group Members
            <strong>Yi Yang</strong> <br /> 
            2025 Fall - present, co-advised with <a href="https://engineering.rowan.edu/faculty_staff/listing/huaxia-wang.html" target="_blank">Dr. Huaxia Wang</a>  <br /> 
            M.S., University of Chinese Academy of Science,  China<br /> 
-           B.S., Shandong University, China
+           B.S., Shandong University, China <br />
+           Research Topic: Integrated Sensing and Communication
        </p>
     </div>
 </div>
