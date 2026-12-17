@@ -19,6 +19,16 @@ You can also browse my <a href="https://scholar.google.com/citations?user=qQXNsR
     </div>
 </div>
 
+<div class="media">
+    <div class="media-body">
+       <p class="media-heading">
+          <strong>Privacy Preserving Semantic Communications in Wireless Edge Networks with Vision Language Models</strong><br />
+          Haoran Chang, Mingzhe Chen, <b>Qianqian Zhang</b><br />
+        2026 <a href="https://arxiv.org/abs/2608.21773">[PDF]</a><br />
+       </p>
+    </div>
+</div>
+
 <h3>
     <a name='Journal Publications'></a> Journal Publications
 </h3>
