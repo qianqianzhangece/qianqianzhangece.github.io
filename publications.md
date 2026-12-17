@@ -5,6 +5,19 @@ title: Publications
 
 You can also browse my <a href="https://scholar.google.com/citations?user=qQXNsREAAAAJ&hl=en" target="_blank">Google Scholar profile</a>. 
 <br />
+<h3>
+    <a name='Pre-print Papers'></a> Journal Publications
+</h3>
+
+<div class="media">
+    <div class="media-body">
+       <p class="media-heading">
+          <strong>Domain-Generalizable Semantic Communications With Pilot-Assisted Adaptation over Wireless Channels</strong><br />
+          Haoran Chang, Sweekar Piya, Xiajun Jiang, <b>Qianqian Zhang</b><br />
+        2026 <a href="https://arxiv.org/pdf/2611.33758">[PDF]</a><br />
+       </p>
+    </div>
+</div>
 
 <h3>
     <a name='Journal Publications'></a> Journal Publications
