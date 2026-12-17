@@ -6,7 +6,7 @@ title: Publications
 You can also browse my <a href="https://scholar.google.com/citations?user=qQXNsREAAAAJ&hl=en" target="_blank">Google Scholar profile</a>. 
 <br />
 <h3>
-    <a name='Pre-print Papers'></a> Journal Publications
+    <a name='Pre-print Works'></a> Preprints
 </h3>
 
 <div class="media">
