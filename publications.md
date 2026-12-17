@@ -13,8 +13,7 @@ You can also browse my <a href="https://scholar.google.com/citations?user=qQXNsR
     <div class="media-body">
        <p class="media-heading">
           <strong>Domain-Generalizable Semantic Communications With Pilot-Assisted Adaptation over Wireless Channels</strong><br />
-          Haoran Chang, Sweekar Piya, Xiajun Jiang, <b>Qianqian Zhang</b><br />
-        2026 <a href="https://arxiv.org/pdf/2611.33758">[PDF]</a><br />
+          Haoran Chang, Sweekar Piya, Xiajun Jiang, <b>Qianqian Zhang</b> <a href="https://arxiv.org/pdf/2611.33758">[PDF]</a><br />
        </p>
     </div>
 </div>
