@@ -12,8 +12,8 @@ You can also browse my <a href="https://scholar.google.com/citations?user=qQXNsR
 <div class="media">
     <div class="media-body">
        <p class="media-heading">
-          <strong>Domain-Generalizable Semantic Communications With Pilot-Assisted Adaptation over Wireless Channels</strong><br />
-          Haoran Chang, Sweekar Piya, Xiajun Jiang, <b>Qianqian Zhang</b> <a href="https://arxiv.org/pdf/2611.33758">[PDF]</a><br />
+          <strong>Domain-Generalizable Semantic Communications With Pilot-Assisted Adaptation over Wireless Channels</strong>  <a href="https://arxiv.org/pdf/2611.33758">[PDF]</a> <br />
+          Haoran Chang, Sweekar Piya, Xiajun Jiang, <b>Qianqian Zhang</b> <br />
        </p>
     </div>
 </div>
@@ -21,8 +21,8 @@ You can also browse my <a href="https://scholar.google.com/citations?user=qQXNsR
 <div class="media">
     <div class="media-body">
        <p class="media-heading">
-          <strong>Privacy Preserving Semantic Communications in Wireless Edge Networks with Vision Language Models</strong><br />
-          Haoran Chang, Mingzhe Chen, <b>Qianqian Zhang</b>  <a href="https://arxiv.org/abs/2608.21773">[PDF]</a><br />
+          <strong>Privacy Preserving Semantic Communications in Wireless Edge Networks with Vision Language Models</strong>  <a href="https://arxiv.org/abs/2608.21773">[PDF]</a>  <br />
+          Haoran Chang, Mingzhe Chen, <b>Qianqian Zhang</b>  <br />
        </p>
     </div>
 </div>
